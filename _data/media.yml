@@ -1,4 +1,22 @@
 research_cas_cuhk:
+  - title: "SchurVBD: Displacement Progress"
+    type: video
+    source: "/videos/RA-Phd track/SchurVBD/demo_01_displacement_progress.mp4"
+  - title: "SchurVBD: Stiffness"
+    type: video
+    source: "/videos/RA-Phd track/SchurVBD/demo_02_stiffness.mp4"
+  - title: "SchurVBD: Mesh Resolution"
+    type: video
+    source: "/videos/RA-Phd track/SchurVBD/demo_03_mesh_resolution.mp4"
+  - title: "SchurVBD: Time Step Size"
+    type: video
+    source: "/videos/RA-Phd track/SchurVBD/demo_04_time_step_size.mp4"
+  - title: "SchurVBD: Contact"
+    type: video
+    source: "/videos/RA-Phd track/SchurVBD/demo_05_contact.mp4"
+  - title: "SchurVBD: Scalability"
+    type: video
+    source: "/videos/RA-Phd track/SchurVBD/demo_06_scalability.mp4"
   - title: "PD Insertion with Needle Volume Constraints"
     type: video
     source: "/videos/RA-Phd track/PD insertion needle volume constraints.mp4"
@@ -22,12 +40,12 @@ research_cas_cuhk:
     source: "/videos/3dbrain.png"
 
 research_cas_cuhk_preview:
+  - title: "SchurVBD: Stiffness"
+    type: video
+    source: "/videos/RA-Phd track/SchurVBD/demo_02_stiffness.mp4"
   - title: "PD Insertion with Needle Volume Constraints"
-    type: image
-    source: "/videos/RA-Phd track/PD insertion needle volume constraints.gif"
-  - title: "PD Rabbit Cutting with Low-Rank Updates"
-    type: image
-    source: "/videos/RA-Phd track/PD low rank update cutting-rabbit.gif"
+    type: video
+    source: "/videos/RA-Phd track/PD insertion needle volume constraints.mp4"
 
 research_georgia_tech:
   - title: "Particle Flow Map Simulation I"

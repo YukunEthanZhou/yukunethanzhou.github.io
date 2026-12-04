@@ -34,8 +34,9 @@ Education
 Research Output
 ======
 
-- **Manuscript accepted with minor revisions, ACM Transactions on Graphics (TOG), 2026**: Anonymous author, Yukun Zhou, and other authors. About the enhancement of Vertex Block Descent.
+- **Accepted for publication in ACM Transactions on Graphics (TOG), 2026**: Yuxiong Qin, Yukun Zhou, Qinfu Zhang, and Zhongkai Zhang. *SchurVBD: Accelerating Vertex Block Descent by Mitigating Pseudo-Stiffness via Local Schur Relaxation.*
 - **Manuscript under review**: Yukun Zhou\* and other authors. A paper on games, ICT4D, player experience, and well-being.
+- **Manuscript submitted (anonymous review)**: Yukun Zhou and other authors. A paper on cable manipulation and real-to-sim-to-real.
 
 Research
 ======
@@ -46,6 +47,7 @@ University of California, Los Angeles, Los Angeles, USA<br>
 Advised by Dr. [Chenfanfu Jiang](https://www.math.ucla.edu/~cffjiang/index.html), June 2026 - Present.
 
 - Working on robot-learning policy training, real-to-sim-to-real workflows, and real-robot perception and control experiments.
+- **Manuscript submitted (anonymous review)**: A paper on cable manipulation and real-to-sim-to-real.
 
 *Demos and further details are not publicly available prior to publication, but I am happy to discuss the work.*
 </div>
@@ -56,13 +58,11 @@ Chinese Academy of Sciences (Hong Kong Institute of Science and Innovation) and 
 Advised by Dr. [Zhongkai Zhang](https://scholar.google.com/citations?hl=zh-CN&user=IsXcUo4AAAAJ&view_op=list_works&sortby=pubdate) and Dr. [Hongbin Liu](https://www.cair-cas.org.hk/article/29), July 2025 - June 2026.
 
 - **First-author manuscript in preparation**: Completed the main experiments and am preparing a paper draft on accurate rod-insertion simulation algorithms based on Projective Dynamics and Cosserat rods using Lagrangian constraint-based methods, including thickness-aware rod contact pressure and rotational friction.
-- Contributed to the algorithm discussions, code, and experiments for the Vertex Block Descent enhancement project and paper.
+- Contributed to the formulation, implementation, and experiments for **SchurVBD**, accepted for publication in **ACM Transactions on Graphics (TOG), 2026**.
 - Developed and reproduced SDF soft-body contact, DiSect differentiable cutting, FEM, Projective Dynamics cutting with low-rank update methods, and lung puncturing simulation with Warp.
 - Completed human brain 3D reconstruction from MRI images using neural networks.
 
 {% include media-row.html label="CAS and CUHK research" accent="blue" media_key="research_cas_cuhk_preview" limit=2 %}
-
-<p><small><em>VBD images are not uploaded while the manuscript revision is in progress.</em></small></p>
 
 <p class="detail-link"><a href="/projects/cas-cuhk-ra/" target="_blank" rel="noopener noreferrer" data-new-tab="true">View CAS and CUHK RA-PhD project <span aria-hidden="true">&rarr;</span></a></p>
 </div>
