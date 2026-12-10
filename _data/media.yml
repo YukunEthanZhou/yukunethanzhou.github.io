@@ -40,9 +40,9 @@ research_cas_cuhk:
     source: "/videos/3dbrain.png"
 
 research_cas_cuhk_preview:
-  - title: "SchurVBD: Stiffness"
+  - title: "SchurVBD: Contact"
     type: video
-    source: "/videos/RA-Phd track/SchurVBD/demo_02_stiffness.mp4"
+    source: "/videos/RA-Phd track/SchurVBD/demo_05_contact.mp4"
   - title: "PD Insertion with Needle Volume Constraints"
     type: video
     source: "/videos/RA-Phd track/PD insertion needle volume constraints.mp4"

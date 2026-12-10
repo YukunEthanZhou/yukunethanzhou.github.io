@@ -5,7 +5,7 @@
     {% for item in media_items limit:media_limit %}
       <div class="media-row__item project-media project-media--{{ include.accent | default: 'slate' }}">
         {% if item.type == "video" %}
-          <video controls preload="metadata" aria-label="{{ item.title }}">
+          <video controls playsinline preload="metadata" aria-label="{{ item.title }}">
             <source src="{{ item.source | relative_url }}">
           </video>
         {% else %}

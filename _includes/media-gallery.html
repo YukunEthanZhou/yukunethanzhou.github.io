@@ -4,7 +4,7 @@
     <figure class="media-gallery__item">
       <div class="media-gallery__media">
         {% if item.type == "video" %}
-          <video controls preload="metadata" aria-label="{{ item.title }}">
+          <video controls playsinline preload="metadata" aria-label="{{ item.title }}">
             <source src="{{ item.source | relative_url }}">
           </video>
         {% else %}
