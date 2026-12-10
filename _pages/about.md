@@ -34,10 +34,10 @@ Education
 Research Output
 ======
 
-- **Accepted for publication in ACM Transactions on Graphics (TOG), 2026**: Yuxiong Qin, Yukun Zhou, Qinfu Zhang, and Zhongkai Zhang. *SchurVBD: Accelerating Vertex Block Descent by Mitigating Pseudo-Stiffness via Local Schur Relaxation.*
-- **Under review, ACM CHI Conference on Human Factors in Computing Systems, 2027**: Yukun Zhou\*, Shiwei Hong\*, and Zhicong Lu. *I Was Playing Anyway: Consumption, Labor, Guilt, and Self-Discipline in Mobile Game Economies among Low Resource Chinese College Students.*
-- **Manuscript in Preparation, Not Submitted**: Yukun Zhou\*, Yumeng He\*, Fanlian Zeng, Yu Fang, Chun Yuan, Yanjia Huang, Yin Yang, Yunuo Chen, and Chenfanfu Jiang. *RealCable: A Real2Sim2Real Pipeline for Elastoplastic Cable Manipulation.*
-- **Manuscript in Preparation, Not Submitted**: Yukun Zhou, Yuxiong Qin, and Zhongkai Zhang. *Rod Insertion into Deformable Materials.*
+- Yuxiong Qin, <u>Yukun Zhou</u>, Qinfu Zhang, and Zhongkai Zhang. **SchurVBD: Accelerating Vertex Block Descent by Mitigating Pseudo-Stiffness via Local Schur Relaxation.** Accepted by ACM Transactions on Graphics (TOG), 2026.
+- (Under review) <u>Yukun Zhou</u>\*, Shiwei Hong\*, and Zhicong Lu. **I Was Playing Anyway: Consumption, Labor, Guilt, and Self-Discipline in Mobile Game Economies among Low Resource Chinese College Students.** ACM CHI Conference on Human Factors in Computing Systems, 2027.
+- (Manuscript in Preparation, Not Submitted) <u>Yukun Zhou</u>\*, Yumeng He\*, Fanlian Zeng, Yu Fang, Chun Yuan, Yanjia Huang, Yin Yang, Yunuo Chen, and Chenfanfu Jiang. **RealCable: A Real2Sim2Real Pipeline for Elastoplastic Cable Manipulation.**
+- (Manuscript in Preparation, Not Submitted) <u>Yukun Zhou</u>, Yuxiong Qin, and Zhongkai Zhang. **Rod Insertion into Deformable Materials.**
 
 \* Equal contribution.
 
