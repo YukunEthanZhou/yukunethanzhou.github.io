@@ -31,13 +31,21 @@ Education
 - **[University of Southern California](https://www.usc.edu/)**, M.S. in Computer Science - Game Development, 2023 - 2025. CGPA: 3.87 / 4.0.
 - **[City University of Hong Kong](https://www.cityu.edu.hk/en)**, B.S. in Computer Science, Minor in Creative Media, 2019 - 2023. First Class Honors; CGPA: 3.8 / 4.3; top 10%
 
-Research Output
+<span id="research-output"></span>
+
+Publications & Manuscripts
 ======
+{: #publications-manuscripts}
 
 - Yuxiong Qin, <u>Yukun Zhou</u>, Qinfu Zhang, and Zhongkai Zhang. **SchurVBD: Accelerating Vertex Block Descent by Mitigating Pseudo-Stiffness via Local Schur Relaxation.** Accepted by ACM Transactions on Graphics (TOG), 2026.
 - (Under review) <u>Yukun Zhou</u>\*, Shiwei Hong\*, and Zhicong Lu. **I Was Playing Anyway: Consumption, Labor, Guilt, and Self-Discipline in Mobile Game Economies among Low Resource Chinese College Students.** ACM CHI Conference on Human Factors in Computing Systems, 2027.
-- (Manuscript in Preparation, Not Submitted) <u>Yukun Zhou</u>\*, Yumeng He\*, Fanlian Zeng, Yu Fang, Chun Yuan, Yanjia Huang, Yin Yang, Yunuo Chen, and Chenfanfu Jiang. **RealCable: A Real2Sim2Real Pipeline for Elastoplastic Cable Manipulation.**
-- (Manuscript in Preparation, Not Submitted) <u>Yukun Zhou</u>, Yuxiong Qin, and Zhongkai Zhang. **Rod Insertion into Deformable Materials.**
+
+Ongoing Work
+======
+{: #ongoing-work}
+
+- (Manuscript in preparation) <u>Yukun Zhou</u>\*, Yumeng He\*, Fanlian Zeng, Yu Fang, Chun Yuan, Yanjia Huang, Yin Yang, Yunuo Chen, and Chenfanfu Jiang. **RealCable: A Real2Sim2Real Pipeline for Elastoplastic Cable Manipulation.**
+- (Manuscript in preparation) <u>Yukun Zhou</u>, Yuxiong Qin, and Zhongkai Zhang. **Rod Insertion into Deformable Materials.**
 
 \* Equal contribution.
 
@@ -50,7 +58,7 @@ University of California, Los Angeles, Los Angeles, USA<br>
 Advised by Dr. [Chenfanfu Jiang](https://www.math.ucla.edu/~cffjiang/index.html), June 2026 - Present.
 
 - Working on robot-learning policy training, real-to-sim-to-real workflows, and real-robot perception and control experiments.
-- **Co-first-author manuscript in preparation, not submitted**: *RealCable: A Real2Sim2Real Pipeline for Elastoplastic Cable Manipulation.*
+- **Co-first-author manuscript in preparation**: *RealCable: A Real2Sim2Real Pipeline for Elastoplastic Cable Manipulation.*
 
 *Demos and further details are not publicly available prior to publication, but I am happy to discuss the work.*
 </div>
@@ -60,7 +68,7 @@ Advised by Dr. [Chenfanfu Jiang](https://www.math.ucla.edu/~cffjiang/index.html)
 Chinese Academy of Sciences (Hong Kong Institute of Science and Innovation) and The Chinese University of Hong Kong, Hong Kong<br>
 Advised by Dr. [Zhongkai Zhang](https://scholar.google.com/citations?hl=zh-CN&user=IsXcUo4AAAAJ&view_op=list_works&sortby=pubdate) and Dr. [Hongbin Liu](https://www.cair-cas.org.hk/article/29), July 2025 - June 2026.
 
-- **First-author manuscript in preparation, not submitted**: *Rod Insertion into Deformable Materials.* Research on accurate rod-insertion simulation algorithms based on Projective Dynamics and Cosserat rods using Lagrangian constraint-based methods, including rod contact pressure and rotational friction.
+- **First-author manuscript in preparation**: *Rod Insertion into Deformable Materials.* Research on accurate rod-insertion simulation algorithms based on Projective Dynamics and Cosserat rods using Lagrangian constraint-based methods, including rod contact pressure and rotational friction.
 - Contributed to the formulation, implementation, and experiments for **SchurVBD**, accepted for publication in **ACM Transactions on Graphics (TOG), 2026**.
 - Developed and reproduced SDF soft-body contact, DiSect differentiable cutting, FEM, Projective Dynamics cutting with low-rank update methods, and lung puncturing simulation with Warp.
 - Completed human brain 3D reconstruction from MRI images using neural networks.
