@@ -57,8 +57,7 @@ Research
 University of California, Los Angeles, Los Angeles, USA<br>
 Advised by Dr. [Chenfanfu Jiang](https://www.math.ucla.edu/~cffjiang/index.html), June 2026 - Present.
 
-- Working on robot-learning policy training, real-to-sim-to-real workflows, and real-robot perception and control experiments.
-- **Co-first-author manuscript in preparation**: *RealCable: A Real2Sim2Real Pipeline for Elastoplastic Cable Manipulation.*
+- Training robot policies for elastoplastic cable manipulation and testing perception and control on real robots as part of a real-to-sim-to-real workflow.
 
 *Demos and further details are not publicly available prior to publication, but I am happy to discuss the work.*
 </div>
@@ -68,8 +67,8 @@ Advised by Dr. [Chenfanfu Jiang](https://www.math.ucla.edu/~cffjiang/index.html)
 Chinese Academy of Sciences (Hong Kong Institute of Science and Innovation) and The Chinese University of Hong Kong, Hong Kong<br>
 Advised by Dr. [Zhongkai Zhang](https://scholar.google.com/citations?hl=zh-CN&user=IsXcUo4AAAAJ&view_op=list_works&sortby=pubdate) and Dr. [Hongbin Liu](https://www.cair-cas.org.hk/article/29), July 2025 - June 2026.
 
-- **First-author manuscript in preparation**: *Rod Insertion into Deformable Materials.* Research on accurate rod-insertion simulation algorithms based on Projective Dynamics and Cosserat rods using Lagrangian constraint-based methods, including rod contact pressure and rotational friction.
-- Contributed to the formulation, implementation, and experiments for **SchurVBD**, accepted for publication in **ACM Transactions on Graphics (TOG), 2026**.
+- Developed a simulation method for rod insertion into deformable materials using Projective Dynamics and Cosserat rods. Used Lagrange multipliers to enforce contact constraints and modeled contact pressure and rotational friction.
+- Contributed to the formulation, implementation, and experiments for **SchurVBD**.
 - Developed and reproduced SDF soft-body contact, DiSect differentiable cutting, FEM, Projective Dynamics cutting with low-rank update methods, and lung puncturing simulation with Warp.
 - Completed human brain 3D reconstruction from MRI images using neural networks.
 
@@ -94,7 +93,6 @@ Advised by Dr. [Bo Zhu](https://faculty.cc.gatech.edu/~bozhu/), June 2024 - Sept
 City University of Hong Kong, Hong Kong<br>
 Advised by Dr. [Zhicong Lu](https://www.cs.toronto.edu/~luzhc/), June 2022 - September 2023.
 
-- **Co-first-author manuscript under review at ACM CHI 2027**: *I Was Playing Anyway: Consumption, Labor, Guilt, and Self-Discipline in Mobile Game Economies among Low Resource Chinese College Students.*
 - Completed an HCI research project on games and ICT4D, leading 13 interviews, thematic analysis, and discussion of the findings to identify design implications and further application scenarios for enhancing player well-being.
 </div>
 
