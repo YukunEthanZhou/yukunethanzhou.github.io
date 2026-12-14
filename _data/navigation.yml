@@ -14,8 +14,11 @@ home_sections:
   - title: "Education"
     url: "#education"
 
-  - title: "Research Output"
-    url: "#research-output"
+  - title: "Publications & Manuscripts"
+    url: "#publications-manuscripts"
+
+  - title: "Ongoing Work"
+    url: "#ongoing-work"
 
   - title: "Research"
     url: "#research"
