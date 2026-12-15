@@ -11,4 +11,6 @@ media_key: "research_cas_cuhk"
 Yuxiong Qin, Yukun Zhou, Qinfu Zhang, and Zhongkai Zhang.<br>
 <strong>Accepted for publication in ACM Transactions on Graphics (TOG), 2026.</strong></p>
 
+<p>I helped refine the SchurVBD formulation and its separation into local and global steps. I proposed a fallback strategy, derived checks for Hessian positive definiteness, and helped implement both. I also contributed to writing the paper and conducted half of the experiments. SchurVBD required 47% fewer iterations than tuned Chebyshev-accelerated VBD.</p>
+
 {% include media-gallery.html %}
