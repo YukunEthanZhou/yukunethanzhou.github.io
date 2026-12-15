@@ -68,7 +68,7 @@ Chinese Academy of Sciences (Hong Kong Institute of Science and Innovation) and 
 Advised by Dr. [Zhongkai Zhang](https://scholar.google.com/citations?hl=zh-CN&user=IsXcUo4AAAAJ&view_op=list_works&sortby=pubdate) and Dr. [Hongbin Liu](https://www.cair-cas.org.hk/article/29), July 2025 - June 2026.
 
 - Developed a simulation method for rod insertion into deformable materials using Projective Dynamics and Cosserat rods. Used Lagrange multipliers to enforce contact constraints and modeled contact pressure and rotational friction.
-- Contributed to the formulation, implementation, and experiments for **SchurVBD**.
+- Helped refine the **SchurVBD** formulation and its separation into local and global steps. Proposed a fallback strategy, derived checks for Hessian positive definiteness, and helped implement both. Contributed to writing the paper and conducted half of the experiments. SchurVBD required 47% fewer iterations than tuned Chebyshev-accelerated VBD.
 - Developed and reproduced SDF soft-body contact, DiSect differentiable cutting, FEM, Projective Dynamics cutting with low-rank update methods, and lung puncturing simulation with Warp.
 - Completed human brain 3D reconstruction from MRI images using neural networks.
 
